@@ -36,7 +36,7 @@
     a { color: inherit; text-decoration: none; }
 
     .page {
-      width: min(100% - 2.5rem, 980px);
+      width: min(100% - 2.5rem, 1020px);
       margin-inline: auto;
     }
 
@@ -76,7 +76,7 @@
     }
 
     .intro {
-      padding-block: clamp(2.8rem, 7vw, 4.8rem) clamp(2.2rem, 5vw, 3.2rem);
+      padding-block: clamp(2.8rem, 7vw, 4.6rem) clamp(2rem, 5vw, 3rem);
     }
 
     .eyebrow {
@@ -113,7 +113,7 @@
     }
 
     .summary {
-      max-width: 66ch;
+      max-width: 68ch;
       margin: 1.1rem 0 0;
       color: var(--muted);
       font-size: 1rem;
@@ -154,7 +154,7 @@
     .btn svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
 
     .section {
-      padding-block: 1.6rem 2.4rem;
+      padding-block: 1.5rem 2.2rem;
     }
 
     h2 {
@@ -167,7 +167,7 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: .9rem;
-      margin-bottom: 2.2rem;
+      margin-bottom: 1.5rem;
     }
 
     .skill-box {
@@ -226,7 +226,7 @@
     .project-context {
       margin: 0;
       color: var(--accent);
-      font-size: .82rem;
+      font-size: .8rem;
       font-weight: 600;
       white-space: nowrap;
     }
@@ -234,7 +234,7 @@
     .project p {
       margin: 0;
       color: var(--muted);
-      font-size: .93rem;
+      font-size: .92rem;
     }
 
     .tags {
@@ -294,9 +294,9 @@
         <p class="role" data-es="Ingeniero en Informática" data-en="Computer Engineer">Ingeniero en Informática</p>
         <p class="location" data-es="Temuco, Chile" data-en="Temuco, Chile">Temuco, Chile</p>
         <p class="summary"
-           data-es="Desarrollo aplicaciones web, APIs con automatización de despliegue (Docker, Ansible, CI/CD) y reportes analíticos en Excel y Power BI."
-           data-en="I build web applications, APIs with automated deployments (Docker, Ansible, CI/CD), and analytical reporting in Excel and Power BI.">
-          Desarrollo aplicaciones web, APIs con automatización de despliegue (Docker, Ansible, CI/CD) y reportes analíticos en Excel y Power BI.
+           data-es="Desarrollo aplicaciones web full-stack, APIs con automatización de despliegue (Docker, Ansible, CI/CD), scripts de escritorio en Python y reportes analíticos en Excel y Power BI."
+           data-en="I build full-stack web apps, APIs with automated deployments (Docker, Ansible, CI/CD), Python desktop utilities, and analytical reporting in Excel and Power BI.">
+          Desarrollo aplicaciones web full-stack, APIs con automatización de despliegue (Docker, Ansible, CI/CD), scripts de escritorio en Python y reportes analíticos en Excel y Power BI.
         </p>
 
         <div class="actions">
@@ -311,16 +311,16 @@
       <section class="section" aria-label="Áreas">
         <div class="skills-grid">
           <div class="skill-box">
-            <strong data-es="Frontend & PWA" data-en="Frontend & PWA">Frontend & PWA</strong>
-            <span>React 18, Vite, Tailwind CSS, Firebase, Workbox</span>
+            <strong data-es="Frontend & Full-Stack" data-en="Frontend & Full-Stack">Frontend & Full-Stack</strong>
+            <span>React 18, Vite, Tailwind CSS, Axios, Firebase, Node.js, Express</span>
           </div>
           <div class="skill-box">
             <strong data-es="Backend & DevOps" data-en="Backend & DevOps">Backend & DevOps</strong>
             <span>Laravel 12, PHP 8.2, Docker, Ansible, Redis, GitHub Actions</span>
           </div>
           <div class="skill-box">
-            <strong data-es="Datos & Cloud" data-en="Data & Cloud">Datos & Cloud</strong>
-            <span>Excel, Power BI, MySQL, AWS EC2, Hadoop</span>
+            <strong data-es="Python, Datos & Cloud" data-en="Python, Data & Cloud">Python, Datos & Cloud</strong>
+            <span>Python, Tkinter, Pillow, Excel, Power BI, MySQL, AWS EC2, Hadoop</span>
           </div>
         </div>
       </section>
@@ -333,17 +333,57 @@
               <h3>SalaSmart</h3>
               <p class="project-context">INACAP</p>
             </div>
-            <p data-es="PWA de gestión y reserva de salas con roles, editor visual de planos con detección de colisiones y chatbot híbrido con control por voz."
-               data-en="Room-booking PWA with role-based access, interactive floorplan editor with collision detection, and a voice-enabled hybrid chatbot.">
-              PWA de gestión y reserva de salas con roles, editor visual de planos con detección de colisiones y chatbot híbrido con control por voz.
+            <p data-es="PWA de gestión y reserva de salas con roles (estudiante, docente y admin), editor visual de planos con detección de colisiones y chatbot híbrido con Claude 3.5 Sonnet y control por voz."
+               data-en="Room-booking PWA with role-based access (student, teacher, admin), interactive floorplan editor with collision detection, and a hybrid chatbot powered by Claude 3.5 Sonnet and voice control.">
+              PWA de gestión y reserva de salas con roles (estudiante, docente y admin), editor visual de planos con detección de colisiones y chatbot híbrido con Claude 3.5 Sonnet y control por voz.
             </p>
             <div class="tags">
               <span class="tag">React 18</span>
               <span class="tag">Vite</span>
               <span class="tag">Firebase</span>
+              <span class="tag">PWA</span>
               <span class="tag">Claude 3.5</span>
             </div>
             <a class="project-link" href="https://github.com/RodrigoGutierrezGZ/salasmart" target="_blank" rel="noopener noreferrer"
+               data-es="Ver repositorio →" data-en="View repository →">Ver repositorio →</a>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <h3 data-es="Espacios Coworking" data-en="Coworking Spaces">Espacios Coworking</h3>
+              <p class="project-context">Full-Stack</p>
+            </div>
+            <p data-es="Aplicación web para gestionar espacios y reservas. Frontend en React (Create React App) consumiendo la API con Axios, backend REST en Node.js con Express y CORS, y MySQL mediante mysql2."
+               data-en="Web application for managing coworking spaces and bookings. React frontend (Create React App) using Axios, Node.js/Express REST backend with CORS, and MySQL via mysql2.">
+              Aplicación web para gestionar espacios y reservas. Frontend en React (Create React App) consumiendo la API con Axios, backend REST en Node.js con Express y CORS, y MySQL mediante mysql2.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Axios</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <a class="project-link" href="https://github.com/RodrigoGutierrezGZ/espacios-coworking" target="_blank" rel="noopener noreferrer"
+               data-es="Ver repositorio →" data-en="View repository →">Ver repositorio →</a>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <h3 data-es="Desktop Mascot — Kirisame Marisa" data-en="Desktop Mascot — Kirisame Marisa">Desktop Mascot — Kirisame Marisa</h3>
+              <p class="project-context">Python</p>
+            </div>
+            <p data-es="Mascota de escritorio transparente y siempre visible animada con 15 frames de sprites PNG. Incluye configuración en JSON, cambio de dirección, modo descanso, arrastre y scripts para procesar sprites."
+               data-en="Always-on-top transparent desktop mascot animated with 15 PNG sprite frames. Features JSON animation config, flip/direction toggle, rest mode, drag support, and sprite-processing scripts.">
+              Mascota de escritorio transparente y siempre visible animada con 15 frames de sprites PNG. Incluye configuración en JSON, cambio de dirección, modo descanso, arrastre y scripts para procesar sprites.
+            </p>
+            <div class="tags">
+              <span class="tag">Python 3.7+</span>
+              <span class="tag">Tkinter</span>
+              <span class="tag">Pillow</span>
+              <span class="tag">JSON</span>
+            </div>
+            <a class="project-link" href="https://github.com/RodrigoGutierrezGZ/desktop-mascot-kirisame-marisa" target="_blank" rel="noopener noreferrer"
                data-es="Ver repositorio →" data-en="View repository →">Ver repositorio →</a>
           </article>
 
